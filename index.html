@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Forca Dos Objetos</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- BOTÃO MENU -->
+<a href="https://wictor-monteiro.github.io/aventura-no-l.e.m.github.io/" class="btn-menu"><i class="fa fa-home fa-2x"></i> MENU</a>
+
+<h1>Forca Matemática</h1>
+
+<div class="game-wrapper">
+
+    <canvas id="canvas"></canvas>
+
+    <div id="hintBox" class="hint-box"></div>
+
+    <div id="wordDisplay"></div>
+
+    <div id="keyboard"></div>
+
+</div>
+
+<!-- PAINEL FINAL -->
+<div id="endPanel" class="end-panel hidden">
+
+  <h2 id="endMessage"></h2>
+  <p id="finalWord"></p>
+
+  <button id="restart">REINICIAR</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
